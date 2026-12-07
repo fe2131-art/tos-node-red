@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Node-RED TOS 7 Docker application.
+# File name MUST be: node-red.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED 是一款低代码编程工具，用于将硬件设备、API 和在线服务连接在一起。在基于浏览器的流程编辑器中构建自动化——将节点拖到画布上、连线并部署——所有流程都保存在 NAS 上的应用数据目录中。基于 Node-RED 官方 Docker 镜像（Apache-2.0 许可证）打包。默认不设身份验证：请在 settings.js 中设置管理员密码，或将应用置于可信网络中使用。"
+
+[zh-hk]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED 是一款低程式碼編程工具，用於將硬件設備、API 和在線服務連接在一起。在基於瀏覽器的流程編輯器中構建自動化——將節點拖到畫布上、連線並部署——所有流程都儲存在 NAS 上的應用資料目錄中。基於 Node-RED 官方 Docker 映像（Apache-2.0 授權）打包。預設不設身份驗證：請在 settings.js 中設定管理員密碼，或將應用置於可信網路中使用。"
+
+[en-us]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[ko-kr]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED는 하드웨어 장치, API, 온라인 서비스를 연결하는 로우코드 프로그래밍 도구입니다. 브라우저 기반 플로우 편집기에서 자동화를 구축하세요 — 노드를 캔버스로 드래그하고 연결한 뒤 배포하면 됩니다. 모든 플로우는 NAS의 앱 데이터 폴더에 저장됩니다. 공식 Node-RED Docker 이미지(Apache-2.0 라이선스)를 기반으로 패키징되었습니다. 기본적으로 인증이 설정되어 있지 않습니다. settings.js에 관리자 비밀번호를 설정하거나 신뢰할 수 있는 네트워크에서 사용하세요."
+
+[ja-jp]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED はハードウェアデバイス、API、オンラインサービスを接続するためのローコードプログラミングツールです。ブラウザベースのフローエディタで自動化を構築できます——ノードをキャンバスにドラッグして配線し、デプロイするだけです。すべてのフローは NAS 上のアプリのデータフォルダに保存されます。公式 Node-RED Docker イメージ（Apache-2.0 ライセンス）を基にパッケージ化しました。既定では認証は設定されていません。settings.js で管理者パスワードを設定するか、信頼できるネットワークでご利用ください。"
+
+[de-de]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED ist ein Low-Code-Programmierwerkzeug zum Verbinden von Hardwaregeräten, APIs und Onlinediensten. Erstellen Sie Automatisierungen in einem browserbasierten Flow-Editor — ziehen Sie Knoten auf die Arbeitsfläche, verbinden Sie sie und stellen Sie sie bereit — alle Flows bleiben im Datenordner der App auf Ihrem NAS. Paketiert aus dem offiziellen Node-RED-Docker-Image (Apache-2.0-Lizenz). Standardmäßig ist keine Authentifizierung eingerichtet: Legen Sie ein Administratorkennwort in settings.js fest oder nutzen Sie die App in einem vertrauenswürdigen Netzwerk."
+
+[fr-fr]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED est un outil de programmation low-code pour relier des appareils matériels, des API et des services en ligne. Créez des automatisations dans un éditeur de flux basé sur le navigateur — glissez des nœuds sur le canevas, reliez-les et déployez — tous les flux restent dans le dossier de données de l'application sur votre NAS. Package créé à partir de l'image Docker officielle Node-RED (licence Apache-2.0). Aucune authentification n'est configurée par défaut : définissez un mot de passe administrateur dans settings.js, ou utilisez l'application sur un réseau de confiance."
+
+[it-it]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED è uno strumento di programmazione low-code per collegare dispositivi hardware, API e servizi online. Crea automazioni in un editor di flussi basato sul browser — trascina i nodi sull'area di lavoro, collegali e distribuisci — tutti i flussi restano nella cartella dati dell'app sul tuo NAS. Pacchetto basato sull'immagine Docker ufficiale di Node-RED (licenza Apache-2.0). Per impostazione predefinita non è configurata alcuna autenticazione: imposta una password di amministrazione in settings.js oppure usa l'app su una rete fidata."
+
+[es-es]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED es una herramienta de programación de bajo código para conectar dispositivos de hardware, API y servicios en línea. Crea automatizaciones en un editor de flujos basado en el navegador — arrastra nodos al lienzo, conéctalos e implémentalos — todos los flujos permanecen en la carpeta de datos de la aplicación en tu NAS. Empaquetado desde la imagen Docker oficial de Node-RED (licencia Apache-2.0). No hay ninguna autenticación configurada por defecto: establece una contraseña de administrador en settings.js o usa la aplicación en una red de confianza."
+
+[hu-hu]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "A Node-RED egy alacsony kódolású programozási eszköz hardvereszközök, API-k és online szolgáltatások összekapcsolására. Készítsen automatizálásokat böngészőalapú folyamat-szerkesztőben — húzza a csomópontokat a vászonra, kösse össze őket és telepítse — minden folyamat az alkalmazás adatmappájában marad a NAS-on. A hivatalos Node-RED Docker-kép (Apache-2.0 licenc) alapján csomagolva. Alapértelmezés szerint nincs hitelesítés beállítva: állítson be rendszergazdai jelszót a settings.js fájlban, vagy használja az alkalmazást megbízható hálózaton."
+
+[pl-pl]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED to narzędzie programistyczne low-code do łączenia urządzeń sprzętowych, API i usług online. Twórz automatyzacje w opartym na przeglądarce edytorze przepływów — przeciągaj węzły na kanwę, łącz je i wdrażaj — wszystkie przepływy pozostają w folderze danych aplikacji na Twoim NAS. Spakowano na podstawie oficjalnego obrazu Docker Node-RED (licencja Apache-2.0). Domyślnie nie skonfigurowano uwierzytelniania: ustaw hasło administratora w pliku settings.js lub korzystaj z aplikacji w zaufanej sieci."
+
+[tr-tr]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED, donanım aygıtlarını, API'leri ve çevrimiçi hizmetleri birbirine bağlamak için düşük kodlu bir programlama aracıdır. Tarayıcı tabanlı akış düzenleyicide otomasyonlar oluşturun — düğümleri tuvale sürükleyin, bağlayın ve dağıtın — tüm akışlar NAS'ınızdaki uygulamanın veri klasöründe kalır. Resmi Node-RED Docker görüntüsünden (Apache-2.0 lisansı) paketlenmiştir. Varsayılan olarak kimlik doğrulama ayarlı değildir: settings.js dosyasında bir yönetici parolası belirleyin veya uygulamayı güvenilir bir ağda kullanın."
+
+[ru-ru]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED — инструмент программирования с минимальным кодом для соединения аппаратных устройств, API и онлайн-сервисов. Создавайте автоматизации в браузерном редакторе потоков — перетаскивайте узлы на холст, соединяйте их и развёртывайте — все потоки остаются в папке данных приложения на вашем NAS. Пакет собран из официального Docker-образа Node-RED (лицензия Apache-2.0). По умолчанию аутентификация не настроена: задайте пароль администратора в settings.js или используйте приложение в доверенной сети."
+
+[pt-pt]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "O Node-RED é uma ferramenta de programação low-code para ligar dispositivos de hardware, API e serviços online. Crie automatizações num editor de fluxos baseado no navegador — arraste nós para o canvas, ligue-os e implemente — todos os fluxos ficam na pasta de dados da aplicação no seu NAS. Empacotado a partir da imagem Docker oficial do Node-RED (licença Apache-2.0). Não existe nenhuma autenticação configurada por predefinição: defina uma palavra-passe de administrador em settings.js ou use a aplicação numa rede de confiança."
+
+[cs-cz]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[da-dk]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[nl-nl]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[nb-no]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[sv-se]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[el-gr]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[ro-ro]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[th-th]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[vi-vn]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[id-id]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[ar-sa]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."
+
+[he-il]
+name = "Node-RED"
+auth = "__PUBLISHER__"
+descript = "Node-RED is a low-code programming tool for wiring together hardware devices, APIs and online services. Build automations in a browser-based flow editor — drag nodes onto a canvas, wire them together and deploy — all flows stay in the app's data folder on your NAS. Packaged from the official Node-RED Docker image (Apache-2.0 license). No authentication is set up by default: set an admin password in settings.js, or keep the app on a trusted network."

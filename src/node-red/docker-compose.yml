@@ -1,0 +1,38 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: nodered/node-red:5.0.10
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Node-RED's user directory (--userDir /data in the image's own
+      # entrypoint): flows, credentials, settings and installed nodes
+      # all live here. Mounting the TOS data folder keeps them across
+      # restarts and upgrades.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    ports:
+      - "18095:1880"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image runs as its own node-red user (uid 1000); the package
+    # follows the established TOS pattern (1000:1000, as in #1-#4 and
+    # #7) so the data directory is writable by the server process.
+    user: "1000:1000"
+    healthcheck:
+      # The image's own healthcheck (HEALTHCHECK CMD node
+      # /healthcheck.js in the image config): it requests the editor
+      # root on the configured uiPort (1880 by default) and exits 0
+      # for any 2xx-4xx response. It reads /data/settings.js, which
+      # Node-RED creates on first boot, so start_period covers the
+      # first-run delay.
+      test: ["CMD-SHELL", "node /healthcheck.js"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18095
+    protocol: http
